@@ -1,0 +1,14 @@
+{
+  "name": "Arch Linux",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "remoteUser": "plinth",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "fish"
+      }
+    }
+  }
+}
